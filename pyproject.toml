@@ -1,0 +1,31 @@
+[build-system]
+build-backend = "hatchling.build"
+requires = ["hatchling"]
+
+[project]
+name = "llama-index-tools-helmswap"
+version = "0.1.0"
+description = "llama-index tools helmswap integration: swap quotes and unsigned swap transactions (non-custodial)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9,<4.0"
+authors = [{ name = "HelmSwap", email = "support@helmswap.com" }]
+keywords = ["helmswap", "swap", "defi", "agent", "non-custodial"]
+dependencies = ["llama-index-core>=0.13.0,<0.15", "httpx>=0.27"]
+
+[project.urls]
+Homepage = "https://helmswap.com"
+Documentation = "https://helmswap.com/developers"
+
+[tool.hatch.build.targets.sdist]
+include = ["llama_index/"]
+
+[tool.hatch.build.targets.wheel]
+include = ["llama_index/"]
+
+[tool.llamahub]
+contains_example = false
+import_path = "llama_index.tools.helmswap"
+
+[tool.llamahub.class_authors]
+HelmSwapToolSpec = "helmswap"
