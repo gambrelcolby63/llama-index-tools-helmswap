@@ -16,6 +16,7 @@ dependencies = ["llama-index-core>=0.13.0,<0.15", "httpx>=0.27"]
 [project.urls]
 Homepage = "https://helmswap.com"
 Documentation = "https://helmswap.com/developers"
+Source = "https://github.com/gambrelcolby63/llama-index-tools-helmswap"
 
 [tool.hatch.build.targets.sdist]
 include = ["llama_index/"]
